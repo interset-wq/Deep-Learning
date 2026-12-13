@@ -26,3 +26,17 @@
 - Minkowski Distance 闵氏距离
 - feature 特征
 - class label 类别标签
+- Positive 正类
+- Negative 负类
+- Accuracy 准确率
+- Precision 精确率/查准率
+- Recall, True Positive Rate 召回率/查全率/真正例率
+- F1 Score F1分数
+- Specificity 特异度
+- False Positive Rate, FPR 假正例率
+- ROC, Receiver Operating Characteristic Curve 召回率与假正例率曲线
+- AUC, Area Under the Curve ROC曲线下的面积，区分正负类的能力
+- confusion matrix 混淆矩阵
+- Grid Search 网格搜索
+- Cross Validation 交叉验证
+- Class Imbalance Bias 类别偏倚

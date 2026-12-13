@@ -21,6 +21,8 @@ model = KNeighborsClassifier()
 model.fit(X_train, y_train)
 # 基于模型进行预测
 y_pred = model.predict(X_test)
-print(y_pred == y_test)
-# 准确率
-print(model.score(X_test, y_test))
+
+if __name__ == '__main__':
+    print(y_pred == y_test)
+    # 准确率
+    print(model.score(X_test, y_test))
