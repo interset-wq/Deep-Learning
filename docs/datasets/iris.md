@@ -1,6 +1,6 @@
 # 鸢尾花数据集
 
-sklearn 内置
+sklearn 内置，多分类问题（三分类）
 
 ```python
 from sklearn.datasets import load_iris
