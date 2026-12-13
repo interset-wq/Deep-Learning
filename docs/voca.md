@@ -40,3 +40,17 @@
 - Grid Search 网格搜索
 - Cross Validation 交叉验证
 - Class Imbalance Bias 类别偏倚
+- Linear Regression 线性回归
+- Polynomial Regression 多项式回归
+- Nonlinear Regression 非线性回归
+- Ridge Regression 岭回归
+- Lasso Regression 套索回归
+- Elastic Net Regression 弹性网络回归
+- Logistic Regression 逻辑回归/对数几率回归
+- step size 学习率
+- VIF 方差膨胀因子
+- One-Hot Encoding 独热编码
+- Mean Squared Error, MSE 均方误差
+- Root Mean Squared Error, RMSE 均方根误差
+- Mean Absolute Error, MAE 平均绝对误差
+- R-Squared 决定系数
