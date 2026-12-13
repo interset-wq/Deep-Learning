@@ -1,0 +1,28 @@
+# 词汇表
+
+- Computer Vision, CV 计算机视觉
+- NLP 自然语言处理
+- V2X 车联网
+- Internet of Things, IoT 物联网
+- Supervised Learning 监督学习
+- Unsupervised Learning 无监督学习
+- Semi-Supervised Learning 半监督学习
+- Regression 回归
+- Classification 分类
+- Clustering 聚类
+- Dimensionality Reduction 降维
+- PCA 主成因分析
+- LDA 线性判别分析
+- t-SNE t分布随机近邻嵌入
+- Association Rule Learning 关联
+- Reinforcement Learning 强化学习
+- DQN 深度Q网络
+- Linear Models 线性模型
+- Non-linear Models 非线性模型
+- SVM with Kernel 带核函数的支持向量机
+- Generative Models 生成模型
+- Discriminative Models 判别模型
+- kNN k最近邻算法
+- Minkowski Distance 闵氏距离
+- feature 特征
+- class label 类别标签
