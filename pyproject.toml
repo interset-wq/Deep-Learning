@@ -7,3 +7,25 @@ requires-python = ">=3.14"
 dependencies = [
     "scikit-learn>=1.10.0",
 ]
+
+[tool.ruff]
+# 仅检查 code/ 目录下的 Python 代码
+include = ["code/**/*.py", "code/**/*.ipynb"]
+line-length = 120
+
+[tool.ruff.lint]
+select = [
+    "E4",   # pycodestyle 错误
+    "E7",   # pycodestyle 语句
+    "E9",   # pycodestyle 运行时错误
+    "F",    # pyflakes
+    "I",    # isort 导入排序
+]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.7",
+]

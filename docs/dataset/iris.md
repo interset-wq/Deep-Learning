@@ -2,6 +2,10 @@
 
 sklearn 内置
 
+```python
+from sklearn.datasets import load_iris
+```
+
 样本总数 150 条
 
 features (4): 单位都是cm
