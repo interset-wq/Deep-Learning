@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>两周搞定深度学习</title>
+  <link rel="stylesheet" href="vendor/vue.css">
+  <style>
+    :root {
+      --theme-color: #42b983;
+    }
+    body:not(.sidebar-mini) .sidebar {
+      font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+    }
+    .markdown-section code {
+      font-family: Consolas, "JetBrains Mono", monospace;
+    }
+  </style>
+</head>
+<body>
+  <div id="app">加载中，请稍候……</div>
+  <script>
+    window.$docsify = {
+      el: '#app',
+      homepage: 'README.md',
+      sidebar: '_sidebar.md',
+      loadSidebar: true,
+      subMaxLevel: 3,
+      search: {
+        placeholder: '搜索文档…',
+        noData: '没有找到结果',
+        depth: 3
+      },
+      auto2top: true,
+      relativePath: true
+    };
+  </script>
+  <script src="vendor/docsify.min.js"></script>
+  <script src="vendor/search.min.js"></script>
+</body>
+</html>
