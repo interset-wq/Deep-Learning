@@ -15,6 +15,6 @@ X = iris.data
 # 标签
 y = iris.target
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     print(type(X), type(y))
     print(X[0], y[0])

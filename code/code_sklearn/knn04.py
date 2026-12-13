@@ -6,11 +6,11 @@
 - 预测
 - 评估模型
 """
+
 from sklearn.datasets import load_iris
-from sklearn.model_selection import train_test_split
-from sklearn.neighbors import KNeighborsClassifier
-from sklearn.model_selection import GridSearchCV
 from sklearn.metrics import classification_report, confusion_matrix
+from sklearn.model_selection import GridSearchCV, train_test_split
+from sklearn.neighbors import KNeighborsClassifier
 
 """加载数据集"""
 X, y = load_iris(return_X_y=True)
@@ -24,20 +24,16 @@ gscv = GridSearchCV(
     # 模型
     estimator=KNeighborsClassifier(),
     # 超参数组合
-    param_grid={
-        'n_neighbors': list(range(1, 16, 2)),
-        'weights': ['uniform', 'distance'],
-        'p': [1, 2]
-    },
+    param_grid={"n_neighbors": list(range(1, 16, 2)), "weights": ["uniform", "distance"], "p": [1, 2]},
     # 5折交叉验证
-    cv=5 
+    cv=5,
 )
 # 训练模型
 gscv.fit(X_train, y_train)
 
 # 最优参数组合和模型
-print('最优参数:', gscv.best_params_)
-print('评分:', gscv.best_score_)
+print("最优参数:", gscv.best_params_)
+print("评分:", gscv.best_score_)
 
 """基于模型进行预测"""
 # 自动使用最优的参数组合
