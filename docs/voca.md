@@ -54,3 +54,4 @@
 - Root Mean Squared Error, RMSE 均方根误差
 - Mean Absolute Error, MAE 平均绝对误差
 - R-Squared 决定系数
+- SGD, Stochastic Gradient Descent 随机梯度下降
