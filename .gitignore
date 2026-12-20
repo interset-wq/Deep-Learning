@@ -31,5 +31,14 @@ env/
 
 # Test / coverage
 .pytest_cache/
+.ruff_cache/
 .coverage
 htmlcov/
+
+# Deep learning artifacts (large files, never track)
+checkpoints/
+runs/
+*.pt
+*.pth
+*.onnx
+*.safetensors
